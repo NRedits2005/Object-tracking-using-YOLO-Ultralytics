@@ -1,0 +1,31 @@
+# Requirements for this YOLO project (minimal + notes)
+# Install with: py -m pip install -r requirements.txt
+
+# Core: YOLO (Ultralytics)
+ultralytics>=8.0.0
+
+# Computer vision / video handling
+opencv-python>=4.7.0
+Pillow>=9.0.0
+
+# Tracker used in the repo
+deep-sort-realtime>=1.5.0
+
+# Numerical
+numpy>=1.24
+
+# NOTE: PyTorch is required by ultralytics but must match your CUDA/CPU setup.
+# Recommended: install PyTorch separately using the official instructions to select the correct CUDA wheel.
+# Examples (choose ONE):
+# - CPU-only (Windows):
+#     py -m pip install torch --index-url https://download.pytorch.org/whl/cpu
+# - CUDA 12.1 (example):
+#     py -m pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+# If you want a CPU-only fallback entry in this file, uncomment the next line:
+# torch>=2.1.0
+
+# Helpful utilities (optional)
+matplotlib>=3.7
+tqdm>=4.65
+
+# End of file
